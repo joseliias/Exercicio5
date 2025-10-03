@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depoimentos</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .depoimento {
+            width: 500px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .depoimento+.depoimento {
+            margin-top: 20px;
+            /* Espaço entre cards */
+        }
+
+        blockquote {
+            font-style: italic;
+            color: #555;
+            font-size: 16px;
+            margin: 0 0 15px;
+            padding-left: 15px;
+            border-left: 4px solid #ff4040;
+        }
+
+        .autor {
+            font-weight: bold;
+            text-align: right;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .estrelas {
+            color: gold;
+            font-size: 18px;
+            display: block;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="depoimento">
+        <blockquote>
+            O atendimento foi excelente e o produto superou minhas expectativas.
+            Recomendo a todos!
+        </blockquote>
+        <p class="autor">— Maria Oliveira</p>
+        <span class="estrelas">⭐️⭐️⭐️⭐️⭐️</span>
+    </div>
+
+    <div class="depoimento">
+        <blockquote>
+            Serviço rápido e de ótima qualidade. Com certeza voltarei a contratar!
+        </blockquote>
+        <p class="autor">— João Pereira</p>
+        <span class="estrelas">⭐️⭐️⭐️⭐️☆</span>
+    </div>
+
+</body>
+
+</html>
